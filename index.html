@@ -106,6 +106,12 @@ html[lang="en"] .es-only{display:none!important}
 @keyframes grow{to{width:var(--w)}}
 .crudo .src{margin-top:16px;font-family:var(--mono);font-size:11.5px;color:var(--muted);line-height:1.5}
 
+.crudo .tag .serie{white-space:nowrap}
+.crudo .shot{display:block;margin-top:16px;border-radius:10px;overflow:hidden;border:1px solid var(--ink-3)}
+.crudo .shot img{display:block;width:100%;height:auto}
+.crudo .desc{margin-top:14px;font-size:15px;line-height:1.5;color:var(--muted)}
+.crudo .cta{margin-top:16px}
+
 /* Secciones */
 section{padding:72px 0;border-top:1px solid var(--ink-3)}
 .sec-head{display:grid;grid-template-columns:1fr 2fr;gap:24px;align-items:end;margin-bottom:36px}
@@ -248,15 +254,13 @@ footer .wrap{display:contents}
       </div>
     </div>
 
-    <aside class="crudo" aria-label="Dato crudo destacado">
-      <div class="tag"><span class="eyebrow">Dato crudo · América Latina 2025</span><span class="serie">#DatoCrudo</span></div>
-      <h3>Bolivia tiene la <b>mayor participación laboral femenina</b> de la región</h3>
-      <div class="bars" role="img" aria-label="Participación laboral femenina 2025: Bolivia 72,9 %, Perú 65,0 %, Paraguay 59,0 %">
-        <div class="bar lead"><span class="n">Bolivia</span><div class="track"><div class="fill" style="--w:72.9%"></div></div><span class="v">72,9 %</span></div>
-        <div class="bar"><span class="n">Perú</span><div class="track"><div class="fill" style="--w:65%;animation-delay:.12s"></div></div><span class="v">65,0 %</span></div>
-        <div class="bar"><span class="n">Paraguay</span><div class="track"><div class="fill" style="--w:59%;animation-delay:.24s"></div></div><span class="v">59,0 %</span></div>
-      </div>
-      <p class="src">Fuente: Banco Mundial, estimaciones modeladas de la OIT (tasa de participación femenina, 15+ años). Serie 1990–2025, 20 países. Procesado en el proyecto <a href="https://github.com/MarceloMedinaNP/participacion-laboral-femenina-latam" target="_blank" rel="noopener">participacion-laboral-femenina-latam</a>.</p>
+    <aside class="crudo" aria-label="Proyecto destacado: ¿Qué hay cerca?">
+      <div class="tag"><span class="eyebrow">Proyecto destacado · Cochabamba</span><span class="serie">App web</span></div>
+      <h3>¿Qué hay cerca? <b>La farmacia, el taller o el cajero más próximo</b>, en tu celular</h3>
+      <a class="shot" href="https://marcelomedinanp.github.io/que-hay-cerca/" target="_blank" rel="noopener"><img src="que-hay-cerca.webp" width="860" height="620" alt="Mapa del centro de Cochabamba en la app, con las farmacias más cercanas numeradas alrededor del punto elegido"></a>
+      <p class="desc">Elige entre más de 20 rubros y te muestra los 10 lugares más cercanos y cómo llegar. Se instala desde el navegador y busca sin conexión.</p>
+      <div class="cta"><a class="btn primary" href="https://marcelomedinanp.github.io/que-hay-cerca/" target="_blank" rel="noopener">Probar la app ↗</a><a class="btn" href="https://github.com/MarceloMedinaNP/que-hay-cerca" target="_blank" rel="noopener">Ver código ↗</a></div>
+      <p class="src">Datos y mapa: © colaboradores de OpenStreetMap (ODbL), Protomaps.</p>
     </aside>
   </header>
 </div>
@@ -306,7 +310,7 @@ footer .wrap{display:contents}
 
       <article class="card">
         <div class="top"><h3>Participación laboral femenina</h3><span class="pill live">publicado</span></div>
-        <p>Dashboard interactivo de 20 países latinoamericanos, serie 1990–2025. El hallazgo que abre esta página sale de aquí.</p>
+        <p>Dashboard interactivo de 20 países latinoamericanos, serie 1990–2025. Hallazgo: en 2025, Bolivia tiene la participación más alta de la región (72,9 %).</p>
         <div class="tech"><span>Banco Mundial / OIT</span><span>Dashboard</span><span>GitHub</span></div>
         <div class="links"><a href="https://github.com/MarceloMedinaNP/participacion-laboral-femenina-latam" target="_blank" rel="noopener">Ver proyecto ↗</a></div>
       </article>
@@ -527,15 +531,13 @@ footer .wrap{display:contents}
       </div>
     </div>
 
-    <aside class="crudo" aria-label="Featured raw data">
-      <div class="tag"><span class="eyebrow">Raw data · Latin America 2025</span><span class="serie">#DatoCrudo</span></div>
-      <h3>Bolivia has the <b>highest female labor-force participation</b> in the region</h3>
-      <div class="bars" role="img" aria-label="Female labor-force participation 2025: Bolivia 72.9%, Peru 65.0%, Paraguay 59.0%">
-        <div class="bar lead"><span class="n">Bolivia</span><div class="track"><div class="fill" style="--w:72.9%"></div></div><span class="v">72.9 %</span></div>
-        <div class="bar"><span class="n">Peru</span><div class="track"><div class="fill" style="--w:65%;animation-delay:.12s"></div></div><span class="v">65.0 %</span></div>
-        <div class="bar"><span class="n">Paraguay</span><div class="track"><div class="fill" style="--w:59%;animation-delay:.24s"></div></div><span class="v">59.0 %</span></div>
-      </div>
-      <p class="src">Source: World Bank, ILO modeled estimates (female labor-force participation rate, ages 15+). 1990–2025 series, 20 countries. Processed in <a href="https://github.com/MarceloMedinaNP/participacion-laboral-femenina-latam" target="_blank" rel="noopener">participacion-laboral-femenina-latam</a>.</p>
+    <aside class="crudo" aria-label="Featured project: ¿Qué hay cerca?">
+      <div class="tag"><span class="eyebrow">Featured project · Cochabamba</span><span class="serie">Web app</span></div>
+      <h3>¿Qué hay cerca? <b>The nearest pharmacy, repair shop or ATM</b>, on your phone</h3>
+      <a class="shot" href="https://marcelomedinanp.github.io/que-hay-cerca/" target="_blank" rel="noopener"><img src="que-hay-cerca.webp" width="860" height="620" alt="Map of downtown Cochabamba in the app, with the nearest pharmacies numbered around the chosen point"></a>
+      <p class="desc">Pick from 20+ categories and see the 10 closest places and how to get there. Installs from the browser and searches offline.</p>
+      <div class="cta"><a class="btn primary" href="https://marcelomedinanp.github.io/que-hay-cerca/" target="_blank" rel="noopener">Try the app ↗</a><a class="btn" href="https://github.com/MarceloMedinaNP/que-hay-cerca" target="_blank" rel="noopener">View code ↗</a></div>
+      <p class="src">Data and map: © OpenStreetMap contributors (ODbL), Protomaps.</p>
     </aside>
   </header>
 </div>
@@ -585,7 +587,7 @@ footer .wrap{display:contents}
 
       <article class="card">
         <div class="top"><h3>Female labor-force participation</h3><span class="pill live">live</span></div>
-        <p>Interactive dashboard covering 20 Latin American countries, 1990–2025. The finding that opens this page comes from here.</p>
+        <p>Interactive dashboard covering 20 Latin American countries, 1990–2025. Finding: in 2025, Bolivia has the highest rate in the region (72.9 %).</p>
         <div class="tech"><span>World Bank / ILO</span><span>Dashboard</span><span>GitHub</span></div>
         <div class="links"><a href="https://github.com/MarceloMedinaNP/participacion-laboral-femenina-latam" target="_blank" rel="noopener">View project ↗</a></div>
       </article>
